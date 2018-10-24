@@ -3,14 +3,16 @@ List of Workshop topics
 Proposed Topics subject to discussion
 The order is arbitrary beyond workshop 1
 PART 1
-	Workshop 1 Introduction to CBU
+
+***
+Workshop 1 Introduction to CBU
 o	Overview of the CBU 
 o	Experimental Design 
 o	Types of Sequencing
 o	General NGS pipeline steps 
-	Pairedend vs Single end (when to do what and why)
-	Fastq file – description
-	BAM file -description
+* Pairedend vs Single end (when to do what and why)
+* Fastq file – description
+* BAM file -description
 o	Applications of NGS
 	Interesting Case Studies !!
 	When to use what sequencing machine – brief (detailed by Genomics Core) 
@@ -125,3 +127,5 @@ o	    Finding preinstalled tools
 o	Submitting Jobs
 o	    Being a good HPC citizen
 o	        Getting your data off Colonial One
+
+***
